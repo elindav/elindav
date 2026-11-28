@@ -43,11 +43,12 @@
 
 **💻 Computer Science**
 
-![Algorithms](https://img.shields.io/badge/Algorithms-CS211-00599C?style=for-the-badge)
-![Data Structures](https://img.shields.io/badge/Data_Structures-CS121-007ACC?style=for-the-badge)
+![Intro CS](https://img.shields.io/badge/Introduction_to_CS-CS110-2980B9?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/Object--Oriented_Programming-CS120-6C3483?style=for-the-badge)
 ![Computer Organization](https://img.shields.io/badge/Computer_Organization-CS130-34495E?style=for-the-badge)
-![Intro CS](https://img.shields.io/badge/Introduction_to_CS-CS110-2980B9?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data_Structures-CS121-007ACC?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-CS211-00599C?style=for-the-badge)
+
 
 **📐 Mathematics**
 
