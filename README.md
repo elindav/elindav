@@ -57,7 +57,7 @@
 ![Calculus III](https://img.shields.io/badge/Calculus_III-CS102-2ECC71?style=for-the-badge)
 ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-CS104-3498DB?style=for-the-badge)
 ![Discrete Mathematics](https://img.shields.io/badge/Discrete_Mathematics-CS111-8E44AD?style=for-the-badge)
-![ODE](https://img.shields.io/badge/ODE-CS105-E67E22?style=for-the-badge)
+![Ordinary Differential Equations](https://img.shields.io/badge/ODE-CS105-E67E22?style=for-the-badge)
 ![Probability](https://img.shields.io/badge/Probability-CS107-E74C3C?style=for-the-badge)
 ![Statistics](https://img.shields.io/badge/Statistics-CS108-F39C12?style=for-the-badge)
 ![Numerical Analysis](https://img.shields.io/badge/Numerical_Analysis-CS112-1ABC9C?style=for-the-badge)
